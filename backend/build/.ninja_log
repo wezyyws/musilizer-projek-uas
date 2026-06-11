@@ -1,0 +1,9 @@
+# ninja log v7
+94	454	8028484948063400	CMakeFiles/musilizer_backend.dir/src/Playlist.cpp.obj	2ac05bea68465375
+111	580	8028484948224084	CMakeFiles/musilizer_backend.dir/src/HistoryStack.cpp.obj	84f4ca3e1e9bdcdd
+125	610	8028484948369741	CMakeFiles/musilizer_backend.dir/src/PriorityQueue.cpp.obj	1fdea8ad980e7ab5
+74	3182	8028484947858361	CMakeFiles/musilizer_backend.dir/src/Song.cpp.obj	ceb0eaaa28a2ca0f
+84	3358	8028484947952960	CMakeFiles/musilizer_backend.dir/src/Library.cpp.obj	d2020cc1c2c4b430
+141	5999	8028484948530711	CMakeFiles/musilizer_backend.dir/src/FileManager.cpp.obj	a715e47fd1a0e5cc
+57	6024	8028484947688529	CMakeFiles/musilizer_backend.dir/src/main.cpp.obj	d630def0bec3989d
+6024	6429	8028485007359565	musilizer_backend.exe	ca472fbff154c1ef

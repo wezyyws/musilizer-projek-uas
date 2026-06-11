@@ -1,0 +1,3 @@
+C:/Users/CodexSandboxOffline/.codex/.sandbox/cwd/6d964c811f2a1806/backend/build/CMakeFiles/musilizer_backend.dir
+C:/Users/CodexSandboxOffline/.codex/.sandbox/cwd/6d964c811f2a1806/backend/build/CMakeFiles/edit_cache.dir
+C:/Users/CodexSandboxOffline/.codex/.sandbox/cwd/6d964c811f2a1806/backend/build/CMakeFiles/rebuild_cache.dir
